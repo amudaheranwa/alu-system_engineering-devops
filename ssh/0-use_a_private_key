@@ -1,3 +1,4 @@
 #!/usr/bin/env bash
+# Connects to my server as the user ubuntu over SSH, using the private key ~/.ssh/school
 
 ssh -i ~/.ssh/school ubuntu@18.130.225.140
